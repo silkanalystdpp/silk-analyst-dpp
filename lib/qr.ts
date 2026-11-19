@@ -9,7 +9,10 @@ export interface GenerateQrOptions {
 export async function generateGs1DigitalLinkQr({
   gtin,
   serial,
-  baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
+  baseUrl =
+  typeof window !== 'undefined'
+    ? window.location.origin
+    : process.env.NEXT_PUBLIC_SITE_URL || 'https://silk-analyst-dpp.netlify.app'
 }: GenerateQrOptions): Promise<string> {
   // GS1 Digital Link standard URI format: /01/{gtin}/21/{serial}
   const gs1Uri = `${baseUrl.replace(/\/$/, '')}/01/${gtin}/21/${serial}`;
