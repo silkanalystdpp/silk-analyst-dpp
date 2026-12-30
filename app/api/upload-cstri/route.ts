@@ -7,11 +7,11 @@ export async function POST(request: NextRequest) {
     const file = formData.get('file') as File | null;
     const reportNumber = formData.get('reportNumber') as string;
     const testDate = formData.get('testDate') as string;
-    const fiberPurity = parseFloat(formData.get('fiberPurity') as string || '100');
-    const degummingLoss = parseFloat(formData.get('degummingLoss') as string || '24.5');
-    const colorFastness = (formData.get('colorFastness') as string) || '4-5';
-    const warpDenier = parseFloat(formData.get('warpDenier') as string || '20.5');
-    const weftDenier = parseFloat(formData.get('weftDenier') as string || '22.0');
+    const fiberPurity = parseFloat(formData.get('fiberPurity') as string || '');
+    const degummingLoss = parseFloat(formData.get('degummingLoss') as string || '');
+    const colorFastness = (formData.get('colorFastness') as string) || 'Pending';
+    const warpDenier = parseFloat(formData.get('warpDenier') as string || '');
+    const weftDenier = parseFloat(formData.get('weftDenier') as string || '');
 
     if (!reportNumber) {
       return NextResponse.json({ error: 'Report number is required' }, { status: 400 });
