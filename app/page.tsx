@@ -44,18 +44,18 @@ export default function AdminMintPage() {
   // DPP Batch & Mint Parameters
   const [formData, setFormData] = useState({
     enterpriseId: 'a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d', // Tale of Thari ID
-    cstriReportId: 'b2c3d4e5-f6a7-8b9c-0d1e-2f3a4b5c6d7e',
-    batchIdentifier: 'TOT-2026-NOV-KOR-06',
-    ufiGln: '8908000000027',
-    gtin: '08908000000101',
-    variety: 'Mulberry',
-    zariType: 'Pure Silver Zari (Electroplated Gold)',
-    loomType: 'Traditional Throw-Shuttle Pit Loom (Korvai)',
-    reedKunjamCount: '40 Kunjam (2400 ends)',
-    epi: 98,
-    ppi: 90,
-    totalMetersWoven: 42.5,
-    unitCount: 2
+    cstriReportId: '',
+    batchIdentifier: '',
+    ufiGln: '',
+    gtin: '',
+    variety: 'Select or type custom blend (e.g., Mulberry + Eri)',
+    zariType: '',
+    loomType: '',
+    reedKunjamCount: '',
+    epi: '',
+    ppi: '',
+    totalMetersWoven: '',
+    unitCount: ''
   });
 
   // Fetch ledger items when switching to the Audit Ledger tab
