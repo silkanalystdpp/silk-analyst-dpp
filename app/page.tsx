@@ -31,13 +31,13 @@ export default function AdminMintPage() {
 
   // CSTRI Lab Parameters
   const [cstriForm, setCstriForm] = useState({
-    reportNumber: 'CSTRI/MYS/2026/KB-1045',
-    testDate: '2026-11-18',
-    fiberPurity: '100.00',
-    degummingLoss: '24.20',
-    colorFastness: '4-5',
-    warpDenier: '20.5',
-    weftDenier: '22.0',
+    reportNumber: '',
+    testDate: '',
+    fiberPurity: '',
+    degummingLoss: '',
+    colorFastness: '',
+    warpDenier: '',
+    weftDenier: '',
   });
   const [certFile, setCertFile] = useState<File | null>(null);
 
