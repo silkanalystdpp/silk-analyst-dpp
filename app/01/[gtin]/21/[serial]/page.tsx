@@ -167,8 +167,12 @@ export default async function PassportPage({ params }: PageProps) {
             </div>
             <div className="p-3 rounded-xl border border-neutral-100 bg-[#FAFAFA]">
               <span className="text-[10px] uppercase text-neutral-500 font-semibold block">Degumming Loss</span>
-              <span className="text-lg font-bold text-neutral-800">{cstri?.degumming_loss_pct}%</span>
-              <span className="block text-[10px] text-neutral-400 mt-0.5">Optimal Range</span>
+              <span className="text-lg font-bold text-neutral-800">
+  {Number(cstri?.degumming_loss_pct) > 0 ? `${cstri?.degumming_loss_pct}%` : 'Pending'}
+</span>
+<span className="block text-[10px] text-neutral-400 mt-0.5">
+  {Number(cstri?.degumming_loss_pct) > 0 ? 'Optimal Range' : 'Awaiting Lab Test'}
+</span>
             </div>
             <div className="p-3 rounded-xl border border-neutral-100 bg-[#FAFAFA]">
               <span className="text-[10px] uppercase text-neutral-500 font-semibold block">Color Fastness</span>
