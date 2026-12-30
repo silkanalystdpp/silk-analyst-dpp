@@ -187,6 +187,13 @@ export default function AdminMintPage() {
     }
   };
 
+  const handleChange = (
+  event: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>
+) => {
+  const { name, value } = event.target;
+  setFormData((prev) => ({ ...prev, [name]: value }));
+};
+
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-[#1E1E1E] antialiased py-10 px-4 sm:px-6 print:bg-white print:p-0">
       <div className="max-w-4xl mx-auto space-y-8 print:max-w-none">
@@ -343,19 +350,32 @@ export default function AdminMintPage() {
                 </div>
 
                 <div>
-                  <label className="block text-neutral-600 font-semibold mb-1">Silk Variety</label>
-                  <select
-                    name="variety"
-                    value={formData.variety}
-                    onChange={handleBatchChange}
-                    className="w-full px-3 py-2 border rounded-lg bg-white focus:outline-none focus:ring-1 focus:ring-[#5B21B6]"
-                  >
-                    <option value="Mulberry">Mulberry</option>
-                    <option value="Eri">Eri</option>
-                    <option value="Tasar">Tasar</option>
-                    <option value="Muga">Muga</option>
-                  </select>
-                </div>
+  <label className="block text-neutral-600 font-semibold mb-1">
+    Silk / Fiber Variety
+  </label>
+  <input
+    type="text"
+    name="variety"
+    list="silk-variety-options"
+    value={formData.variety}
+    onChange={handleChange}
+    placeholder="Select or type custom blend (e.g., Mulberry + Eri)"
+    required
+    className="w-full px-3 py-2 border rounded-lg bg-white focus:outline-none focus:ring-1 focus:ring-[#5B21B6]"
+  />
+  <datalist id="silk-variety-options">
+    <option value="Mulberry" />
+    <option value="Eri" />
+    <option value="Tussar" />
+    <option value="Muga" />
+    <option value="Kora Silk" />
+    <option value="Mulberry + Eri" />
+    <option value="Eri + Banana Linen" />
+    <option value="Kora Silk + Bamboo" />
+    <option value="Mulberry + Pashmina" />
+    <option value="Eri + Spun Tussar" />
+  </datalist>
+</div>
 
                 <div>
                   <label className="block text-neutral-600 font-semibold mb-1">Zari Specification</label>
