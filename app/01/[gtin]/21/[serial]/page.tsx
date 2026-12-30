@@ -227,7 +227,7 @@ export default async function PassportPage({ params }: PageProps) {
           </p>
           <div className="text-center pt-2">
             <p className="text-[11px] text-neutral-400">
-              Audited & Powered by <span className="font-serif font-bold text-white">Silk Analyst</span>
+              Structured & Powered by <strong className="text-white">Silk Analyst LLP</strong>
             </p>
             <a
     href={`/01/${item.gtin}/21/${item.serial_number}?format=jsonld`}
