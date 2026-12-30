@@ -197,7 +197,7 @@ export default async function PassportPage({ params }: PageProps) {
               <span className="font-semibold text-neutral-800 text-right">{batch?.loom_type}</span>
             </div>
             <div className="flex justify-between py-1.5">
-              <span className="text-neutral-500">Zari Specification</span>
+              <span className="text-neutral-500">Zari/Extra Weft Spec</span>
               <span className="font-semibold text-neutral-800 text-right">{batch?.zari_type}</span>
             </div>
             <div className="flex justify-between py-1.5">
